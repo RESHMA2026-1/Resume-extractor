@@ -1,0 +1,14 @@
+RESHMA CHANDRAN.C
+Email: reshmac@email.com
+Phone: 9876545678
+
+Education:
+B.Tech 
+
+Skills:
+Python
+Machine Learning
+Data Analysis
+
+Experience:
+Intern at ABC Company
